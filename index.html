@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA y bienestar académico: Herramientas para el Grado en Derecho o Dobles Grados en Derecho</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            /* Simulación de fuente clara y legible */
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            font-size: 15px; /* Base 15px para texto más grande */
+        }
+        .text-sm {
+            font-size: 11px; /* Base 11px para texto pequeño */
+        }
+        .azul-claro {
+            background-color: #f0f7ff; /* Un azul muy claro */
+        }
+        .azul-oscuro {
+            background-color: #1e3a8a; /* Un azul oscuro profundo */
+        }
+        .hero-background {
+            /* Primera URL de imagen para el hero */
+            background-image: url('https://images.pexels.com/photos/2861798/pexels-photo-2861798.jpeg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .hero-background::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            /* Capa semitransparente azul oscuro para contraste */
+            background: rgba(30, 58, 138, 0.75); 
+            z-index: 1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <header class="hero-background text-white py-24 sm:py-32">
+        <div class="hero-content container mx-auto px-6 max-w-7xl text-center">
+            <p class="text-sm uppercase tracking-widest opacity-90 mb-4 font-semibold">tu salud es prioritaria</p>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-8 leading-snug">
+                El bienestar en el aprendizaje jurídico: más allá de las 2 horas
+            </h1>
+            <p class="text-lg opacity-90 mb-10 max-w-4xl mx-auto">
+                La educación universitaria ha de tener presente los límites cognitivos: aprender mejor no es aprender más duro. 
+            </p>
+        </div>
+    </header>
+
+    <section id="problema" class="py-16 bg-azul-claro">
+        <div class="container mx-auto px-6 max-w-6xl text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">
+                El desafío de la fatiga cognitiva
+            </h2>
+            <p class="text-lg text-gray-700 max-w-4xl mx-auto">
+                La clase magistral de 120 minutos muestra una quiebra clara: el punto de inflexión crítico de la atención se sitúa entre los 45 y 50 minutos. Las lecciones más extensas producen en algunos casos fatiga atencional, reduciendo la asimilación de conocimientos y derivando en altos niveles de ansiedad y estrés.	
+      Por todo ello, estamos trabajando en tres ideas innovadoras, germen de tres aplicaciones IA, que podrían convertir cada una de estas dificultades en una oportunidad de bienestar y aprendizaje eficaz.
+            </p>
+        </div>
+    </section>
+
+    <section id="soluciones" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="space-y-20">
+                
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-center border-b pb-10 border-gray-200">
+                    <div class="lg:col-span-1 flex justify-center">
+                        <img src="https://images.pexels.com/photos/4769486/pexels-photo-4769486.jpeg" alt="Estudiante relajado planificando tareas" class="rounded-xl shadow-2xl w-full max-w-xs object-cover aspect-square">
+                    </div>
+                    <div class="lg:col-span-2 space-y-4">
+                        <span class="text-lg font-extrabold text-azul-oscuro uppercase tracking-wider">IDEA 1: “Optimizador del foco”. </span>
+                        <h3 class="text-2xl font-bold text-gray-900">Protege tu energía: la agenda al servicio de tu mente</h3>
+                        <p class="text-lg text-gray-700">
+                            La aplicación limitará tu fatiga cognitiva: analizará tu agenda (clases, horarios, tareas) y te ayudará a combinar o alternar tareas densas (como la clase magistral) con otras más ligeras. Su objetivo principal sería asegurar que la clase de ciento veinte minutos viene precedida de una actividad que requiere mejor esfuerzo.
+                        </p>
+                        <p class="text-lg font-semibold text-gray-800">
+                            La meta es simple: proteger tu fase de recuperación cognitiva para que puedas afrontar la clase magistral con la máxima solvencia y agilidad mental.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-center border-b pb-10 border-gray-200">
+                    <div class="lg:col-span-1 flex justify-center order-first lg:order-last">
+                        <img src="https://images.pexels.com/photos/5676744/pexels-photo-5676744.jpeg" alt="Grupo de estudio interactuando" class="rounded-xl shadow-2xl w-full max-w-xs object-cover aspect-square">
+                    </div>
+                    <div class="lg:col-span-2 space-y-4 order-last lg:order-first">
+                        <span class="text-lg font-extrabold text-azul-oscuro uppercase tracking-wider">IDEA 2: “Micro simulaciones”. </span>
+                        <h3 class="text-2xl font-bold text-gray-900">De la teoría a la acción: role-play en pequeños bloques</h3>
+                        <p class="text-lg text-gray-700">
+                            Para romper con la dinámica de escucha pasiva, la aplicación plantea tareas breves, “micro simulaciones”, ejercicios relacionados con la clase magistral que pueden resolverse en cinco o diez minutos. Se fomentará así la fijación de conocimientos y la aplicación de la teoría a la práctica.
+                        </p>
+                        <p class="text-lg font-semibold text-gray-800">
+                            Aprenderás a interpretar la norma en supuestos prácticos durante la clase magistral.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-center">
+                    <div class="lg:col-span-1 flex justify-center">
+                        <img src="https://images.pexels.com/photos/789822/pexels-photo-789822.jpeg" alt="Estudiante usando tecnología para aprender" class="rounded-xl shadow-2xl w-full max-w-xs object-cover aspect-square">
+                    </div>
+                    <div class="lg:col-span-2 space-y-4">
+                        <span class="text-lg font-extrabold text-azul-oscuro uppercase tracking-wider">IDEA 3: “Explícalo fácil”. </span>
+                        <h3 class="text-2xl font-bold text-gray-900">La prueba de fuego: valida tu lógica y aumenta tu seguridad</h3>
+                        <p class="text-lg text-gray-700">
+                            Esta herramienta atendería un impulso clásico en el estudiantado de asignaturas jurídicas: comprobar si ha entendido un concepto. La aplicación recibirá tu explicación y valorará su lógica, precisión y claridad, facilitándote claves para mejorarla, asegurando tus conocimientos e impulsando tu motivación por seguir aprendiendo.
+                        </p>
+                        <p class="text-lg font-semibold text-gray-800">
+                            ¿Puedes explicarlo de manera sencilla y clara? ¡Entonces lo has entendido!
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20 azul-oscuro text-white">
+        <div class="container mx-auto px-6 max-w-5xl text-center">
+            <h2 class="text-3xl sm:text-4xl font-extrabold mb-6">¡Tu opinión es vital para nuestro estudio! </h2>
+            <p class="text-lg mb-10 opacity-95 max-w-4xl mx-auto">
+                Estamos en la fase de valoración de las distintas ideas, por eso necesitamos tus comentarios y observaciones para saber qué herramienta podría cambiar realmente tu experiencia académica.
+            </p>
+            
+            <div class="p-8 bg-indigo-900 rounded-xl shadow-2xl">
+                <p class="text-xl font-semibold mb-6">
+                    Anímate a enviarnos un correo y cuéntanos:
+                </p>
+                <ul class="list-none space-y-3 text-left max-w-lg mx-auto mb-8">
+                    <li>➡️ ¿Qué idea te parece más útil? ¿Por qué?</li>
+                    <li>➡️ ¿Pagarías una pequeña cantidad mensual (3/5 €) por una app derivada de la idea que más te ha gustado?</li>
+                </ul>
+
+                <a href="mailto:patriciamsdoc@gmail.com?subject=Feedback%20Proyecto%20IA%20Educacion%20Legal%202025&body=Hola,%20tras%20ver%20las%20tres%20soluciones%20propuestas%20[Optimizador%20del%20Foco,%20Micro%20Simulaciones,%20'Expl%C3%ADcalo%20F%C3%A1cil'],%20considero%20que%20la%20m%C3%A1s%20%C3%BAtil%20para%20m%C3%AD%20es%20la%20Opci%C3%B3n%20[Indicar%201,%202%20o%203].%0A%0A1.%20Mi%20razonamiento%20es:%20[Escribe%20aqu%C3%AD%20tu%20opini%C3%B3n]%0A%0A2.%20Estar%C3%ADa%20dispuesto%20a%20pagar%20una%20cantidad%20m%C3%ADnima%20por%20esta%20soluci%C3%B3n:%20[S%C3%AD%20o%20No].%0A%0AGracias." 
+                   class="inline-block bg-white text-gray-900 font-bold py-3 px-8 rounded-full text-lg hover:bg-gray-200 transition duration-300 shadow-xl transform hover:scale-105">
+                    Escríbenos a patriciamsdoc@gmail.com 
+                </a>
+            </div> 
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-6">
+        <div class="container mx-auto px-6 max-w-7xl text-center text-sm">
+            <p>© 2025 Proyecto de investigación sobre innovación y educación universitaria. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
